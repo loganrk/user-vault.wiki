@@ -18,7 +18,7 @@ Registers a new user in the system.
 ```json
 {
   "username": "user@example.com",
-  "password": "securePassword123",
+  "password": "securePassword@123",
   "name": "User Name"
 }
 ```
