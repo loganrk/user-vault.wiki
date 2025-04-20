@@ -1,5 +1,5 @@
 # API Documentation
 
 Welcome to the API documentation. Below are the available endpoints:
-
+- **[Login User](/loganrk/userVault/wiki/User-Login)** 
 - **[Register User](/loganrk/userVault/wiki/User-Register)** 
