@@ -3,7 +3,7 @@
 All requests must be authenticated using JWT tokens.
 
 - **Header**:  
-  `Authorization: Bearer <your-token>`
+  `Authorization: Bearer <api-key>`
 
 ---
 
