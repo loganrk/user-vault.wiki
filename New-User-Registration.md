@@ -44,6 +44,19 @@ Registers a new user in the system.
 
 
 #### ❌ Error & Status Codes
+```json
+{
+  "status": 400,
+  "success": false,
+  "error": [
+    {
+      "msg": "validation failed: username is required"
+    }
+  ],
+  "data": {}
+}
+```
+
 
 | Status Code | Error Message                      | Description                                              |
 |-------------|------------------------------------|----------------------------------------------------------|
