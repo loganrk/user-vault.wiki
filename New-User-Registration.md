@@ -25,8 +25,7 @@ Registers a new user in the system.
 | Field     | Type   | Required | Description                                                                 |
 |-----------|--------|----------|-----------------------------------------------------------------------------|
 | username  | string | Yes      | Email or username of the user                                               |
-| password  | string | Yes      | Plaintext password. 
-Must be at least 8 characters and contain at least one digit, one uppercase letter, one lowercase letter, and one special character. |
+| password  | string | Yes      | Plaintext password. Must be at least 8 characters and contain at least one digit, one uppercase letter, one lowercase letter, and one special character. |
 | name      | string | Yes      | Full name of the user                                                       |
 
 
