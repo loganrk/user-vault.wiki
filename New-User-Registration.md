@@ -33,7 +33,12 @@ Registers a new user in the system.
 
 ```json
 {
-  "message": "User registered successfully. Please check your email to activate the account."
+  "status": 200,
+  "success": true,
+  "error": [],
+  "data": {
+    "message": "Account created successfully."
+  }
 }
 ```
 
