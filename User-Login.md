@@ -68,7 +68,7 @@ Logs a user in using query parameters.
 
 ---
 
-### 🔥 Possible Errors
+###  Possible Errors
 
 | Status Code          | Error Message                                                  | Description                                                           |
 |----------------------|----------------------------------------------------------------|-----------------------------------------------------------------------|
