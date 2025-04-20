@@ -43,7 +43,7 @@ Registers a new user in the system.
 ```
 
 
-#### ❌ Error & Status Codes
+#### ❌ Error Response
 ```json
 {
   "status": 400,
@@ -56,7 +56,7 @@ Registers a new user in the system.
   "data": {}
 }
 ```
-
+#### Possible Errors
 
 | Status Code | Error Message                      | Description                                              |
 |-------------|------------------------------------|----------------------------------------------------------|
