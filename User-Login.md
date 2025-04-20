@@ -46,11 +46,7 @@ Logs a user in using query parameters.
   "success": true,
   "error": [],
   "data": {
-    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
-    "token_type": "Bearer",
-    "expires_in": 3600,
     "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
-    "message": "Login successful."
   }
 }
 ```
@@ -85,14 +81,3 @@ Logs a user in using query parameters.
 | 500 Internal Server Error | `internal server error`                                     | Unexpected failure such as DB errors or hashing issues               |
 
 ---
-
-### 🎟️ Token Information
-
-Upon successful login, tokens are returned in the response:
-
-| Field         | Type   | Description                                                                 |
-|---------------|--------|-----------------------------------------------------------------------------|
-| access_token  | string | The JWT access token used for authenticating subsequent requests            |
-| token_type    | string | Type of the token, typically `Bearer`                                       |
-| expires_in    | int    | Time in seconds after which the access token expires (e.g., 3600 for 1 hour)|
-| refresh_token | string | Optional. Used to obtain a new access token without re-authentication       |
