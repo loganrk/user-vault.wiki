@@ -37,16 +37,15 @@ Registers a new user in the system.
 }
 ```
 
-| Field   | Type   | Description                       |
-|---------|--------|-----------------------------------|
-| message | string | Confirmation of registration      |
 
 #### ❌ Error & Status Codes
 
-| Status Code | Description             | Example Response |
-|-------------|-------------------------|------------------|
-| 201 Created | Success                 | `{ "id": 1, "username": "user@example.com", "name": "User Name" }` |
-| 400 Bad Request | Validation error      | `{ "error": "Username already exists" }` |
-| 401 Unauthorized | Authentication failed | `{ "error": "Invalid credentials" }` |
-
+| Status Code | Error Message                      | Description                                              |
+|-------------|------------------------------------|----------------------------------------------------------|
+| 400 Bad Request | `invalid JSON payload`             | The request body is not valid JSON                       |
+| 400 Bad Request | `invalid query parameters`        | Query params could not be parsed                         |
+| 400 Bad Request | `validation failed: ...`          | Required fields missing or do not meet validation rules  |
+| 405 Method Not Allowed | `unsupported request method`      | A method other than GET or POST was used                |
+| 409 Conflict     | `Username already exists`         | The username is already taken                            |
+| 500 Internal Server Error | `Internal server error`         | Unexpected failure such as DB errors, hashing failure    |
 ---
