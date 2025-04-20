@@ -1,7 +1,7 @@
 
 ## 🔐 Authentication
 
-Request must be authenticated using API keys.
+Request must be authenticated using API key.
 
 - **Header**:  
   `Authorization: Bearer <api-key>`
