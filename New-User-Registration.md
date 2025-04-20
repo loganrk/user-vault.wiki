@@ -10,20 +10,11 @@ All requests must be authenticated using JWT tokens.
 
 ---
 
-## 📋 Endpoints
+## 📋 Endpoint
 
 ### 🟢 POST `/api/v1/register`
 
 Registers a new user in the system.
-
-#### 🔐 Authentication
-No authentication required.
-
-#### 📥 Request Headers
-| Header | Value              | Description              |
-|--------|--------------------|--------------------------|
-| Content-Type | `application/json` | Required |
-| Authorization | _Not needed_ | (Optional/Not used here) |
 
 #### 📦 Request Body
 
