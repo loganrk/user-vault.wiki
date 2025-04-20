@@ -1,6 +1,6 @@
 ## 🔐 Authentication
 
-All requests must be authenticated using JWT tokens.
+Request must be authenticated using API keys.
 
 - **Header**:  
   `Authorization: Bearer <api-key>`
