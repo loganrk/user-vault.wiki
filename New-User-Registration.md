@@ -1,6 +1,3 @@
-
----
-
 ## 🔐 Authentication
 
 All requests must be authenticated using JWT tokens.
