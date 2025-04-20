@@ -22,6 +22,15 @@ Registers a new user in the system.
   "name": "User Name"
 }
 ```
+### 🔵 GET /api/v1/register
+Registers a new user using query parameters
+
+#### 📦 Query Params
+```
+/api/v1/register?username=user@example.com&password=Secure@123&name=User%20Name
+
+```
+
 | Field     | Type   | Required | Description                                                                 |
 |-----------|--------|----------|-----------------------------------------------------------------------------|
 | username  | string | Yes      | Email or username of the user                                               |
