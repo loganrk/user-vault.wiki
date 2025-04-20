@@ -27,7 +27,8 @@ Registers a new user using query parameters
 
 #### 📦 Query Params
 ```
-/api/v1/register?username=user@example.com&password=Secure@123&name=User%20Name
+
+/api/v1/register?username=user@example.com&password=Secure@123&name=Name
 
 ```
 
