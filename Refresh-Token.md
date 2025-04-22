@@ -17,8 +17,7 @@ Authorization: Bearer <refresh-token>
 ### 🟢 POST `/api/v1/register`
 #### 📦 Request Body
 ```json
-{
-}
+EMPTY BODY
 ```
 
 ### 🔵 GET `/api/v1/refresh-token`
@@ -39,7 +38,7 @@ Authorization: Bearer <refresh-token>
   "data": {
     "access_token": "new_access_token_here",
     "refresh_token_type": "rotating|static",
-    "refresh_token": "new_refresh_token_here" // Only for rotating tokens
+    "refresh_token": "new_refresh_token_here" 
   }
 }
 
