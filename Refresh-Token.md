@@ -66,5 +66,6 @@ EMPTY BODY
 | 400 Bad Request    | Token is incorrect or expired      | Refresh token has expired                            |
 | 400 Bad Request    | Account is not active               | User account is not in active status                 |
 | 500 Internal Server Error | Internal server error          | Unexpected system failure during token refresh       |
+---
 
 
