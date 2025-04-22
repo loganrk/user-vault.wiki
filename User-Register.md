@@ -1,3 +1,5 @@
+Registers a new user in the system.
+
 ## 🔐 Authentication
 
 Request must be authenticated using API key.
@@ -11,7 +13,6 @@ Request must be authenticated using API key.
 
 ### 🟢 POST `/api/v1/register`
 
-Registers a new user in the system.
 
 #### 📦 Request Body
 
@@ -23,7 +24,6 @@ Registers a new user in the system.
 }
 ```
 ### 🔵 GET /api/v1/register
-Registers a new user using query parameters
 
 #### 📦 Query Params
 ```
