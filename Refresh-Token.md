@@ -55,7 +55,9 @@ EMPTY BODY
   ],
   "data": {}
 }
+
 ```
+
 #### Possible Errors
 
 | Status Code        | Error Message                       | Description                                           |
