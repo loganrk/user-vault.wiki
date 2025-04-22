@@ -39,6 +39,7 @@ EMPTY BODY
     "refresh_token": "new_refresh_token_here" 
   }
 }
+```
 
 
 #### ❌ Error Response
