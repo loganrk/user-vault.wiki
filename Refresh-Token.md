@@ -16,9 +16,7 @@ Authorization: Bearer <refresh-token>
 
 ### 🟢 POST `/api/v1/register`
 #### 📦 Request Body
-```http
 EMPTY BODY
-```
 
 ### 🔵 GET `/api/v1/refresh-token`
 
