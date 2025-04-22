@@ -62,6 +62,7 @@ EMPTY BODY
 
 | Status Code        | Error Message                       | Description                                           |
 |--------------------|-------------------------------------|-------------------------------------------------------|
+| 405 Method Not Allowed | `unsupported request method`      | A method other than GET or POST was used                |
 | 400 Bad Request    | Token is revoked or incorrect       | Refresh token doesn't exist or has been revoked      |
 | 400 Bad Request    | Token is incorrect or expired      | Refresh token has expired                            |
 | 400 Bad Request    | Account is not active               | User account is not in active status                 |
