@@ -1,3 +1,4 @@
+Logs a user into the system after verifying credentials and login attempt limits. Returns an access token and optionally a refresh token if configured.
 
 ## 🔐 Authentication
 
@@ -12,8 +13,6 @@ Request must be authenticated using API key.
 
 ### 🟢 POST `/api/v1/login`
 
-Logs a user into the system after verifying credentials and login attempt limits. Returns an access token and optionally a refresh token if configured.
-
 #### 📦 Request Body
 
 ```json
@@ -24,8 +23,6 @@ Logs a user into the system after verifying credentials and login attempt limits
 ```
 
 ### 🔵 GET `/api/v1/login`
-
-Logs a user in using query parameters.
 
 #### 📦 Query Params
 
