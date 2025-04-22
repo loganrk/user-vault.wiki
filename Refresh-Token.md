@@ -42,3 +42,27 @@ EMPTY BODY
   }
 }
 
+
+#### ❌ Error Response
+```json
+{
+  "status": 400,
+  "success": false,
+  "error": [
+    {
+      "msg": "Token is incorrect or expired"
+    }
+  ],
+  "data": {}
+}
+```
+#### Possible Errors
+
+| Status Code        | Error Message                       | Description                                           |
+|--------------------|-------------------------------------|-------------------------------------------------------|
+| 400 Bad Request    | Token is revoked or incorrect       | Refresh token doesn't exist or has been revoked      |
+| 400 Bad Request    | Token is incorrect or expired      | Refresh token has expired                            |
+| 400 Bad Request    | Account is not active               | User account is not in active status                 |
+| 500 Internal Server Error | Internal server error          | Unexpected system failure during token refresh       |
+
+
