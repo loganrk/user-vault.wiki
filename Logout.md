@@ -25,7 +25,7 @@ Authorization: Bearer <refresh-token>
 Query Params
 
 ```http
-/api/v1/logout
+`/api/v1/logout`
 ```
 ---
 
