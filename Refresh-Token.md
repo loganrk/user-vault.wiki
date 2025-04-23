@@ -13,10 +13,19 @@ Authorization: Bearer <refresh-token>
 ## 📋 Endpoint
 
 ### 🟢 POST `/api/v1/refresh-token`
+
 #### 📦 Request Body
-EMPTY BODY
+```json
+{}
+```
 
 ### 🔵 GET `/api/v1/refresh-token`
+Query Params
+
+```
+/api/v1/logout
+```
+---
 
 #### ✅ Success Response
 
