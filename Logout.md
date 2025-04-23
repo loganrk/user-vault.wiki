@@ -1,5 +1,4 @@
 
-# 🚪 Logout API
 
 Handles the user logout process, including the validation of the refresh token, revocation of the token, and logging of the logout event.
 
