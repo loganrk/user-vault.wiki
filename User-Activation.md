@@ -72,4 +72,3 @@ Authorization: Bearer <api-key>
 | 400 Bad Request      | `Account is banned`              | Account has been restricted by an admin                                |
 | 500 Internal Server Error | `Internal server error`     | Unexpected system failure during activation                            |
 
----
