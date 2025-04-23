@@ -14,7 +14,7 @@ Authorization: Bearer <refresh-token>
 
 ## 📋 Endpoint
 
-### 🔴 POST `/api/v1/logout`
+### 🟢 POST `/api/v1/logout`
 
 #### 📦 Request Body
 ```json
