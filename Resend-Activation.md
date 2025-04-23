@@ -63,7 +63,7 @@ Authorization: Bearer <api-key>
 }
 ```
 
-#### Possible Errors
+#### ⚠️ Possible Errors
 
 | Status Code | Error Message                | Description                                                  |
 |-------------|------------------------------|--------------------------------------------------------------|
