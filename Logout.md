@@ -18,9 +18,16 @@ Authorization: Bearer <refresh-token>
 
 #### 📦 Request Body
 EMPTY BODY
+```json
+{}
+```
 
 ### 🔵 GET `/api/v1/logout`
+Query Params
 
+```http
+/api/v1/logout
+```
 ---
 
 ### ✅ Success Response
