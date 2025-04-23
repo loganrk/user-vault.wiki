@@ -10,6 +10,16 @@ Authorization: Bearer <api-key>
 
 ## 📋 Endpoint
 
+### 🟢 POST `/api/v1/register`
+
+
+#### 📦 Request Body
+
+```json
+{
+  "token": "eyJhbGciOiJIUzI1..."
+}
+```
 ### 🔵 GET `/api/v1/activate`
 
 Activates a user account using the activation token provided in the URL.
