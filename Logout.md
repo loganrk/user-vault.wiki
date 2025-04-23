@@ -58,7 +58,6 @@ Query Params
 }
 ```
 
----
 
 ### ⚠️ Possible Errors
 
