@@ -11,7 +11,7 @@ Authorization: Bearer <api-key>
 
 ## 📋 Endpoint
 
-### 🟢 POST `/api/v1/register`
+### 🟢 POST `/api/v1/activate`
 
 
 #### 📦 Request Body
