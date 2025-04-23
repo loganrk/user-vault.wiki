@@ -34,6 +34,7 @@ Authorization: Bearer <api-key>
 | Field     | Type   | Required | Description                                |
 |-----------|--------|----------|--------------------------------------------|
 | username  | string | Yes      | The email/username associated with account |
+---
 
 #### ✅ Success Response
 
