@@ -22,7 +22,7 @@ Authorization: Bearer <refresh-token>
 ```
 
 ### 🔵 GET `/api/v1/logout`
-#### Query Params
+#### 📦 Query Params
 
 ```
 /api/v1/logout
