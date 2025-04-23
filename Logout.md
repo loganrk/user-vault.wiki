@@ -17,14 +17,11 @@ Authorization: Bearer <refresh-token>
 ### 🔴 POST `/api/v1/logout`
 
 #### 📦 Request Body
-
-```json
-{
-  "refresh_token": "valid_refresh_token_here"
-}
-```
+EMPTY BODY
 
 ---
+### 🔵 GET `/api/v1/logout`
+
 
 ### ✅ Success Response
 
