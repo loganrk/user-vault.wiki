@@ -1,11 +1,11 @@
 
 ## 🔐 Authentication
 
-Request must be authenticated using API key.
+Requests must include a API Key in the Authorization header.
 
-- **Header**:  
-  `Authorization: Bearer <api-key>`
-
+```http
+Authorization: Bearer <api-key>
+```
 ---
 
 ## 📋 Endpoint
