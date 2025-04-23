@@ -1,3 +1,4 @@
+Resends the activation email to the user if the account is still pending activation.
 
 ## 🔐 Authentication
 
@@ -12,14 +13,22 @@ Authorization: Bearer <api-key>
 
 ### 🟢 POST `/api/v1/resend-activation`
 
-Resends the activation email to the user if the account is still pending activation.
-
 #### 📦 Request Body
 
 ```json
 {
   "username": "user@example.com"
 }
+```
+
+
+### 🔵 GET /api/v1/resend-activation`
+
+#### 📦 Query Params
+```
+
+/api/v1/resend-activation`?username=user@example.com
+
 ```
 
 | Field     | Type   | Required | Description                                |
