@@ -68,7 +68,7 @@ Authorization: Bearer <api-key>
   "data": {}
 }
 ```
-#### Possible Errors
+#### ⚠️ Possible Errors
 
 | Status Code | Error Message                      | Description                                              |
 |-------------|------------------------------------|----------------------------------------------------------|
