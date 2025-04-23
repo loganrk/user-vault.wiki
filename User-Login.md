@@ -2,11 +2,11 @@ Logs a user into the system after verifying credentials and login attempt limits
 
 ## 🔐 Authentication
 
-Request must be authenticated using API key.
+Requests must include a API Key in the Authorization header.
 
-- **Header**:  
-  `Authorization: Bearer <api-key>`
-
+```http
+Authorization: Bearer <api-key>
+```
 ---
 
 ## 📋 Endpoint
@@ -34,6 +34,7 @@ Request must be authenticated using API key.
 |-----------|--------|----------|---------------------------------------------------------------------------------------------------------------------------------------------|
 | username  | string | Yes      | Email or username of the user                                                                                                               |
 | password  | string | Yes      | User's password. Must meet the required strength if enforced (min 8 characters, 1 digit, 1 uppercase, 1 lowercase, and 1 special character). |
+---
 
 #### ✅ Success Response
 
@@ -63,7 +64,7 @@ Request must be authenticated using API key.
 }
 ```
 
-####  Possible Errors
+####  ⚠️ Possible Errors
 
 | Status Code          | Error Message                                                  | Description                                                           |
 |----------------------|----------------------------------------------------------------|-----------------------------------------------------------------------|
