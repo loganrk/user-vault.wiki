@@ -1,3 +1,4 @@
+Activates a user account using the activation token.
 
 ## 🔐 Authentication
 
@@ -21,8 +22,6 @@ Authorization: Bearer <api-key>
 }
 ```
 ### 🔵 GET `/api/v1/activate`
-
-Activates a user account using the activation token provided in the URL.
 
 #### 📦 Query Params
 
