@@ -1,4 +1,4 @@
-# 🧠 UserVault API Documentation
+#  UserVault API Documentation
 
 Welcome to the **UserVault API** documentation! This platform provides a set of secure and user-friendly endpoints for handling user authentication and account management.
 
