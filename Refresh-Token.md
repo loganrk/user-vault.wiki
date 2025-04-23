@@ -1,5 +1,3 @@
-
-# 🔄 Refresh Token API Documentation
 Generates a new access token using a valid refresh token. Implements refresh token rotation when enabled.
 
 ## 🔐 Authentication
