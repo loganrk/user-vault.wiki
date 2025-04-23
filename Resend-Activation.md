@@ -22,7 +22,7 @@ Authorization: Bearer <api-key>
 ```
 
 
-### 🔵 GET /api/v1/resend-activation`
+### 🔵 GET `/api/v1/resend-activation`
 
 #### 📦 Query Params
 ```
