@@ -22,7 +22,6 @@ EMPTY BODY
 ---
 ### 🔵 GET `/api/v1/logout`
 
----
 
 ### ✅ Success Response
 
