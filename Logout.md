@@ -29,7 +29,7 @@ Query Params
 ```
 ---
 
-### ✅ Success Response
+#### ✅ Success Response
 
 ```json
 {
@@ -43,7 +43,7 @@ Query Params
 ```
 
 
-### ❌ Error Response
+#### ❌ Error Response
 
 ```json
 {
@@ -59,7 +59,7 @@ Query Params
 ```
 
 
-### ⚠️ Possible Errors
+#### ⚠️ Possible Errors
 
 | Status Code        | Error Message                  | Description                                               |
 |--------------------|--------------------------------|-----------------------------------------------------------|
