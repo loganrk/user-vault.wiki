@@ -2,7 +2,6 @@ Registers a new user in the system.
 
 ## 🔐 Authentication
 
-
 Requests must include a API Key in the Authorization header.
 
 ```http
@@ -14,7 +13,6 @@ Authorization: Bearer <api-key>
 ## 📋 Endpoint
 
 ### 🟢 POST `/api/v1/register`
-
 
 #### 📦 Request Body
 
@@ -40,6 +38,7 @@ Authorization: Bearer <api-key>
 | password  | string | Yes      | Plaintext password. Must be at least 8 characters and contain at least one digit, one uppercase letter, one lowercase letter, and one special character. |
 | name      | string | Yes      | Full name of the user                                                       |
 
+---
 
 #### ✅ Success Response
 
@@ -53,7 +52,6 @@ Authorization: Bearer <api-key>
   }
 }
 ```
-
 
 #### ❌ Error Response
 ```json
@@ -78,4 +76,3 @@ Authorization: Bearer <api-key>
 | 405 Method Not Allowed | `unsupported request method`      | A method other than GET or POST was used                |
 | 409 Conflict     | `Username already exists`         | The username is already taken                            |
 | 500 Internal Server Error | `Internal server error`         | Unexpected failure such as DB errors, hashing failure    |
----
