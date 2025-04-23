@@ -7,6 +7,8 @@ Requests must include a API Key in the Authorization header.
 
 ```http
 Authorization: Bearer <refresh-token>
+```
+
 ---
 
 ## 📋 Endpoint
