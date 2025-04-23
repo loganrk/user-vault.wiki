@@ -1,3 +1,4 @@
+# 📥 Register User
 Registers a new user in the system.
 
 ## 🔐 Authentication
