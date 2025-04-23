@@ -12,7 +12,7 @@ Authorization: Bearer <refresh-token>
 
 ## 📋 Endpoint
 
-### 🟢 POST `/api/v1/register`
+### 🟢 POST `/api/v1/refresh-token`
 #### 📦 Request Body
 EMPTY BODY
 
