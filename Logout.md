@@ -19,7 +19,7 @@ Authorization: Bearer <refresh-token>
 #### 📦 Request Body
 EMPTY BODY
 
----
+----
 ### 🔵 GET `/api/v1/logout`
 
 
