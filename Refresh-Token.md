@@ -18,12 +18,6 @@ EMPTY BODY
 
 ### 🔵 GET `/api/v1/refresh-token`
 
-#### 📦 Request Headers
-
-| Header          | Value Example              | Required | Description              |
-|-----------------|----------------------------|----------|--------------------------|
-| Authorization   | `Bearer eyJhbGciOiJIUzI1...` | Yes      | Current refresh token    |
-
 #### ✅ Success Response
 
 ```json
