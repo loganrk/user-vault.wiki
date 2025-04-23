@@ -2,11 +2,11 @@ Registers a new user in the system.
 
 ## 🔐 Authentication
 
-Request must be authenticated using API key.
 
-- **Header**:  
-  `Authorization: Bearer <api-key>`
+Requests must include a API Key in the Authorization header.
 
+```http
+Authorization: Bearer <refresh-token>
 ---
 
 ## 📋 Endpoint
