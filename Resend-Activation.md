@@ -27,7 +27,7 @@ Authorization: Bearer <api-key>
 #### 📦 Query Params
 ```
 
-/api/v1/resend-activation`?username=user@example.com
+/api/v1/resend-activation?username=user@example.com
 
 ```
 
